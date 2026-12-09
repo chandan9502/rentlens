@@ -1,0 +1,9 @@
+{
+  "name": "rentlens",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Check whether a private rent increase in England follows the section 13 rules (Renters' Rights Act 2025).",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
