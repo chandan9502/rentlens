@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RentLens: is your rent increase legal?</title>
+<meta name="description" content="Check whether a private rent increase in England follows the section 13 rules that apply from 1 May 2026 under the Renters' Rights Act.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%232a78d6'/><path d='M8 16l8-7 8 7v8H8z' fill='white'/></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><strong>RentLens</strong><nav><a href="#how">How it works</a><a href="https://github.com/chandan9502/rentlens">Code</a></nav></div></header>
+<main id="main" class="wrap">
+  <p class="eyebrow">Private renting · England · from 1 May 2026</p>
+  <h1>Is your rent increase legal?</h1>
+  <p class="lede">Since 1 May 2026, a private landlord in England can raise the rent only with a section 13 notice, at most once a year, with at least two months' notice. Enter the details from your notice to check it in under a minute.</p>
+
+  <form id="form" novalidate>
+    <fieldset>
+      <legend>Your tenancy</legend>
+      <label>When did your tenancy start?<input type="date" name="tenancyStart" required></label>
+      <label>How often do you pay rent?
+        <select name="frequency"><option value="monthly">Monthly</option><option value="weekly">Weekly</option></select></label>
+      <label>When did your last rent increase take effect? <span class="opt">Optional</span><input type="date" name="lastIncrease"></label>
+    </fieldset>
+    <fieldset>
+      <legend>The increase</legend>
+      <label>How did your landlord tell you?
+        <select name="method">
+          <option value="section13">A section 13 rent increase notice</option>
+          <option value="clause">They are using a rent review clause in my tenancy agreement</option>
+          <option value="letter">A letter, email or message</option>
+          <option value="agreement">They asked me to agree or sign a new agreement</option>
+        </select></label>
+      <label>When did you receive it?<input type="date" name="received" required></label>
+      <label>When does the new rent start?<input type="date" name="newStart" required></label>
+      <div class="row">
+        <label>Current rent (£)<input type="number" name="currentRent" min="1" step="0.01" inputmode="decimal" required></label>
+        <label>New rent (£)<input type="number" name="newRent" min="1" step="0.01" inputmode="decimal" required></label>
+      </div>
+    </fieldset>
+  </form>
+
+  <section id="result" aria-live="polite"></section>
+
+  <section id="how" class="how">
+    <h2>How it works</h2>
+    <p>RentLens checks the rules a section 13 rent increase must follow for an assured tenancy in England from 1 May 2026:</p>
+    <ol>
+      <li>The increase must use a section 13 notice. Rent review clauses no longer have any effect, and an informal agreement does not replace the notice.</li>
+      <li>You must get at least two months' notice before the new rent starts.</li>
+      <li>The rent can go up only once a year: not within 52 weeks of the tenancy starting, or of the last increase.</li>
+      <li>The new rent must start at the beginning of a rental period, for example on the 5th if your tenancy started on the 5th.</li>
+    </ol>
+    <p>If the notice follows the rules but you think the new rent is above the market rate, you can ask the First-tier Tribunal (Property Chamber) to decide the rent. Apply before the date the new rent starts. Under the Renters' Rights Act, you cannot be evicted with a section 21 notice for challenging an increase.</p>
+    <h3>What RentLens does not cover</h3>
+    <p>Lodgers, social housing, regulated tenancies, Wales, Scotland and Northern Ireland have different rules. RentLens does not check how the notice was served or whether the form was filled in correctly. Everything runs in your browser: nothing you type is sent or stored.</p>
+    <p class="note">This is general information, not legal advice. For advice on your situation, contact <a href="https://england.shelter.org.uk/housing_advice/private_renting/rent_increases">Shelter</a>, <a href="https://www.citizensadvice.org.uk/housing/">Citizens Advice</a> or your council's housing team.</p>
+    <p class="sources">Sources: <a href="https://www.gov.uk/guidance/renters-rights-act-overview-for-tenants">Renters' Rights Act overview for tenants (GOV.UK)</a>; <a href="https://www.gov.uk/guidance/renting-out-your-property-guidance-for-landlords-and-letting-agents/rent-increases">Rent increases guidance (GOV.UK)</a>; <a href="https://england.shelter.org.uk/housing_advice/private_renting/rent_increases">Shelter: rent increases</a>.</p>
+  </section>
+</main>
+<footer><div class="wrap"><p><strong>RentLens</strong> is an independent open-source project by <a href="https://www.linkedin.com/in/chandangowda952">Chandan Gowda</a>, not affiliated with the government or any charity. MIT licence on <a href="https://github.com/chandan9502/rentlens">GitHub</a>.</p></div></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
