@@ -4,6 +4,8 @@
 
 **Live:** https://chandan9502.github.io/rentlens/
 
+![RentLens checking a sample notice: two rules fail, and it gives the earliest lawful start date](docs/check.png)
+
 ## Why
 
 From 1 May 2026, a private landlord in England can raise an assured tenant's rent only with a section 13 notice, at most once a year, with at least two months' notice. Rent review clauses stopped having any effect. Many tenants still accept increases that do not follow these rules, often because they do not know the rules changed. RentLens turns the rules into a one-minute check, then says what the tenant can do next.
